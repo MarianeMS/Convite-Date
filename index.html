@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Convite Oficial 💜</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #5a189a, #9d4edd);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      max-width: 500px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      color: #ffd6ff;
+      font-weight: bold;
+    }
+
+    .buttons {
+      margin-top: 25px;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 10px;
+      margin: 10px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .accept {
+      background-color: #c77dff;
+      color: white;
+    }
+
+    .accept:hover {
+      background-color: #e0aaff;
+    }
+
+    .deny {
+      background-color: #3c096c;
+      color: white;
+      position: relative;
+    }
+
+    .deny:hover {
+      transform: translateX(20px);
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Convite Oficial 💜</h1>
+
+    <p>
+      Prezada <span class="highlight">Manu</span>,
+    </p>
+
+    <p>
+      Venho por meio desta formalizar um convite para um 
+      <span class="highlight">date CLT</span> em minha residência.
+    </p>
+
+    <p>
+      Objetivo: descansar após uma semana cansativa,  
+      assistir um filminho da nossa lista 🎬  
+      e aproveitar sua companhia (que claramente é o principal benefício).
+    </p>
+
+    <p>
+      Carga horária: flexível  
+      Benefícios: conforto, risadas e talvez um carinho extra 😌
+    </p>
+
+    <div class="buttons">
+      <button class="accept" onclick="aceitou()">Aceitar proposta 💜</button>
+      <button class="deny" id="denyBtn">Recusar (não recomendado)</button>
+    </div>
+
+    <div id="msg" class="hidden">
+      Sabia que você ia aceitar 😌💜 agora só falta aparecer
+    </div>
+  </div>
+
+  <script>
+    function aceitou() {
+      document.getElementById("msg").classList.remove("hidden");
+    }
+
+    const denyBtn = document.getElementById("denyBtn");
+
+    denyBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+      denyBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+  </script>
+
+</body>
+</html>
